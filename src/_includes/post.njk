@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <a class="back" href="/blog/">← Volver al blog</a>
+  <h1>{{ title }}</h1>
+  <time>{{ date | fecha }}</time>
+  {% if imagen %}<img class="cover" src="{{ imagen }}" alt="">{% endif %}
+  <div class="body">{{ content | safe }}</div>
+</article>

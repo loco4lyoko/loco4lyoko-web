@@ -1,0 +1,27 @@
+{% macro post(p) %}
+<a class="card" href="{{ p.url }}">
+  {% if p.data.imagen %}<img src="{{ p.data.imagen }}" alt="">{% endif %}
+  <div><time>{{ p.date | fecha }}</time><h3>{{ p.data.title }}</h3><p>{{ p.data.resumen }}</p></div>
+</a>
+{% endmacro %}
+{% macro descarga(d) %}
+<div class="card dl">
+  <div>
+    <span class="tag">{{ d.data.categoria }}{% if d.data.version %} · v{{ d.data.version }}{% endif %}</span>
+    <h3>{{ d.data.title }}</h3>
+    <p>{{ d.data.descripcion }}</p>
+    <time>{{ d.date | fecha }}</time>
+  </div>
+  {% if d.data.archivo %}<a class="btn" href="{{ d.data.archivo }}" download>⬇ Descargar</a>{% endif %}
+  {% if d.data.link %}<a class="btn alt" href="{{ d.data.link }}" target="_blank" rel="noopener">⬇ Enlace de descarga</a>{% endif %}
+</div>
+{% endmacro %}
+{% macro video(v) %}
+{% set yt = v.data.url | youtubeId %}
+<div class="card vid">
+  {% if yt %}<iframe src="https://www.youtube.com/embed/{{ yt }}" loading="lazy" allowfullscreen></iframe>
+  {% elif v.data.archivo %}<video src="{{ v.data.archivo }}" controls preload="metadata"></video>
+  {% elif v.data.url %}<a class="btn alt" href="{{ v.data.url }}" target="_blank" rel="noopener">▶ Ver video</a>{% endif %}
+  <div><h3>{{ v.data.title }}</h3><p>{{ v.data.descripcion }}</p></div>
+</div>
+{% endmacro %}

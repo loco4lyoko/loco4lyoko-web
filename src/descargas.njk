@@ -1,0 +1,8 @@
+---
+layout: base.njk
+title: Descargas
+permalink: /descargas/
+---
+{% from "cards.njk" import post, descarga, video %}
+<h1>Descargas</h1>
+<div class="grid">{% for x in collections.descargas %}{{ descarga(x) }}{% endfor %}</div>

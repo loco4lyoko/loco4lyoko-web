@@ -1,0 +1,15 @@
+---
+layout: base.njk
+---
+{% from "cards.njk" import post, descarga, video %}
+<section class="hero">
+  <h1>{{ site.nombre }}</h1>
+  <p>{{ site.descripcion }}</p>
+  <a class="btn" href="/descargas/">Ver descargas</a>
+</section>
+<h2>Últimas entradas</h2>
+<div class="grid">{% for p in collections.blog | limit(3) %}{{ post(p) }}{% endfor %}</div>
+<h2>Últimas descargas</h2>
+<div class="grid">{% for d in collections.descargas | limit(3) %}{{ descarga(d) }}{% endfor %}</div>
+<h2>Últimos videos</h2>
+<div class="grid">{% for v in collections.videos | limit(3) %}{{ video(v) }}{% endfor %}</div>
