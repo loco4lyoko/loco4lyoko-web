@@ -1,0 +1,23 @@
+{
+  "cartago": { "n": "CARTAGO", "num": "00", "color": "#3df0ff", "desc": "El corazón del Supercomputador" },
+  "bosque": {
+    "n": "BOSQUE", "num": "01", "color": "#8dff4f", "bg": "/assets/bosque.webp", "char": "/assets/odd.webp", "char2": "/assets/kankrelat.webp",
+    "ruta": "/blog/", "nombre": "Blog", "col": "blog", "pos": "transmisiones",
+    "desc": "Bitácora de todo lo que construyo: avances, ideas, procesos y secretos de cada proyecto."
+  },
+  "banquisa": {
+    "n": "BANQUISA", "num": "02", "color": "#58cbff", "bg": "/assets/banquisa.webp", "char": "/assets/aelita.webp", "char2": "/assets/megatank.webp",
+    "ruta": "/videos/", "nombre": "Videos", "col": "videos", "pos": "grabaciones",
+    "desc": "Unboxings, reviews, tutoriales y demostraciones de los proyectos en acción."
+  },
+  "montana": {
+    "n": "MONTAÑA", "num": "03", "color": "#c59bff", "bg": "/assets/montana.webp", "char": "/assets/ulrich.webp", "char2": "/assets/yumi4.webp",
+    "ruta": "/descargas/", "nombre": "Descargas", "col": "descargas", "pos": "archivos",
+    "desc": "Mods, themes, assets y todo lo que puedes llevarte a tu propio Supercomputador."
+  },
+  "desierto": {
+    "n": "DESIERTO", "num": "04", "color": "#ffa83a", "bg": "/assets/desierto.webp", "char": "/assets/yumi2.webp", "char2": "/assets/yumi3.webp",
+    "ruta": "/proyectos/", "nombre": "Proyectos", "col": "proyectos", "pos": "proyectos",
+    "desc": "Todo lo que está en el laboratorio: en desarrollo, terminado o aún solo una idea."
+  }
+}

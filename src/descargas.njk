@@ -2,7 +2,8 @@
 layout: base.njk
 title: Descargas
 permalink: /descargas/
+sector: montana
+hero: true
 ---
-{% from "cards.njk" import post, descarga, video %}
-<h1>Descargas</h1>
-<div class="grid">{% for x in collections.descargas %}{{ descarga(x) }}{% endfor %}</div>
+{% from "cards.njk" import post, descarga, video, proyecto %}
+<div class="grid">{% for x in collections.descargas %}{{ descarga(x) }}{% else %}<p class="empty">Este sector todavía está vacío. ¡Pronto habrá transmisiones!</p>{% endfor %}</div>

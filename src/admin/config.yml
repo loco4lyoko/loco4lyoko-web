@@ -9,7 +9,7 @@ public_folder: /uploads
 
 collections:
   - name: blog
-    label: Entradas del blog
+    label: Entradas del blog (Bosque)
     label_singular: Entrada
     folder: src/content/blog
     create: true
@@ -22,7 +22,7 @@ collections:
       - { label: Contenido, name: body, widget: markdown }
 
   - name: descargas
-    label: Descargas
+    label: Descargas (Montaña)
     label_singular: Descarga
     folder: src/content/descargas
     create: true
@@ -37,7 +37,7 @@ collections:
       - { label: Enlace externo (Mega, Drive, etc.) para archivos pesados, name: link, widget: string, required: false }
 
   - name: videos
-    label: Videos
+    label: Videos (Banquisa)
     label_singular: Video
     folder: src/content/videos
     create: true
@@ -48,6 +48,21 @@ collections:
       - { label: Enlace (YouTube u otro), name: url, widget: string, required: false }
       - { label: Video liviano (subir mp4), name: archivo, widget: file, required: false }
       - { label: Descripción, name: descripcion, widget: text, required: false }
+
+  - name: proyectos
+    label: Proyectos (Desierto)
+    label_singular: Proyecto
+    folder: src/content/proyectos
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: Título, name: title, widget: string }
+      - { label: Fecha, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Estado, name: estado, widget: select, options: [Idea, En desarrollo, Terminado] }
+      - { label: Progreso (0 a 100), name: progreso, widget: number, min: 0, max: 100, required: false }
+      - { label: Resumen corto, name: resumen, widget: text }
+      - { label: Imagen, name: imagen, widget: image, required: false }
+      - { label: Historia completa, name: body, widget: markdown }
 
   - name: ajustes
     label: Ajustes del sitio

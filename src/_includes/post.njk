@@ -2,9 +2,9 @@
 layout: base.njk
 ---
 <article class="post">
-  <a class="back" href="/blog/">← Volver al blog</a>
-  <h1>{{ title }}</h1>
-  <time>{{ date | fecha }}</time>
+  <a class="back" href="/blog/">◂ VOLVER AL BOSQUE</a>
+  <span class="kicker">TRANSMISIÓN · {{ date | fecha | upper }}</span>
+  <h1 data-decode>{{ title }}</h1>
   {% if imagen %}<img class="cover" src="{{ imagen }}" alt="">{% endif %}
   <div class="body">{{ content | safe }}</div>
 </article>

@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <a class="back" href="/proyectos/">◂ VOLVER AL DESIERTO</a>
+  <span class="kicker">PROYECTO · {{ estado | upper }}</span>
+  <h1 data-decode>{{ title }}</h1>
+  {% if progreso %}<div class="bar big"><i style="--w:{{ progreso }}%"></i><b>{{ progreso }}%</b></div>{% endif %}
+  {% if imagen %}<img class="cover" src="{{ imagen }}" alt="">{% endif %}
+  <div class="body">{{ content | safe }}</div>
+</article>

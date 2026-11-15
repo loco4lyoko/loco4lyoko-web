@@ -1,0 +1,11 @@
+<section class="shero">
+  <div class="shero-bg" data-depth="14" style="background-image:url({{ S.bg }})"></div>
+  <div class="shero-fade"></div>
+  <img class="hc c1" data-depth="-26" src="{{ S.char }}" alt="">
+  <img class="hc c2" data-depth="-44" src="{{ S.char2 }}" alt="">
+  <div class="shero-txt">
+    <span class="kicker">SECTOR {{ S.num }} · {{ S.pos | upper }}: {{ collections[S.col] | length }}</span>
+    <h1 data-decode>{{ S.n }}</h1>
+    <p>{{ S.desc }}</p>
+  </div>
+</section>
