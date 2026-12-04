@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loco4lyoko.netlify.app/sitemap.xml
