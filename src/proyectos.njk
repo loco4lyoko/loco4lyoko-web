@@ -1,9 +1,0 @@
----
-layout: base.njk
-title: Proyectos
-permalink: /proyectos/
-sector: desierto
-hero: true
----
-{% from "cards.njk" import post, descarga, video, proyecto %}
-<div class="grid">{% for x in collections.proyectos %}{{ proyecto(x) }}{% else %}<p class="empty">Este sector todavía está vacío. ¡Pronto habrá transmisiones!</p>{% endfor %}</div>
