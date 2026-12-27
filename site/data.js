@@ -57,7 +57,7 @@ window.LOCO = {
     { code:"SR",   name:"Serbio",               native:"Српски",             url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/SR_CodeLyokoFallOfXana.zip" },
     { code:"RU",   name:"Ruso",                 native:"Русский",            url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/RU_CodeLyokoFallOfXana.zip" },
     { code:"EL",   name:"Griego",               native:"Ελληνικά",           url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/GR_CodeLyokoFallOfXana.zip" },
-    { code:"JA",   name:"Japonés",              native:"日本語",               url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/JA_CodeLyokoFallOfXana.zip" },
+    { code:"JA",   name:"Japonés",              native:"日本語",               url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/JA_v2_CodeLyokoFallOfXana.zip" },
     { code:"KO",   name:"Coreano",              native:"한국어",               url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/KO_CodeLyokoFallOfXana.zip" },
     { code:"ZH",   name:"Chino",                native:"中文",                 url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/ZH_CodeLyokoFallOfXana.zip" },
     { code:"AR",   name:"Árabe",                native:"العربية",            url:"https://github.com/loco4lyoko/loco4lyoko-web/raw/main/juegos/AR_CodeLyokoFallOfXana.zip" }
