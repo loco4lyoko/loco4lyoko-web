@@ -89,7 +89,7 @@ function socCard(s){return '<a class="hud soc rv" style="--bc:'+BC[s.id]+'" href
 var ICO=['krabe','frelion','megatank','manta','kankrelat','blok','rekin','kongre','volk','abanico','katana','espadon','torre1','torre2','skid','esfera','ulrichboss'];
 function buildDyn(){
   var NEWS=[
-   {id:'fox-ja-v2',date:t('d2'),tag:t('tag3'),title:t('t3'),text:t('x3'),img:'desert',logo:'fox_logo',badge:t('b3'),go:t('g3')},
+   {id:'fox-v2',date:t('d2'),tag:t('tag3'),title:t('t3'),text:t('x3'),img:'desert',logo:'fox_logo',badge:t('b3'),go:t('g3')},
    {id:'fox-17',date:t('d1'),tag:t('tag1'),title:t('t1'),text:t('x1'),img:'desert',logo:'fox_logo',badge:t('b1'),go:t('g1')},
    {id:'proyectos',date:t('d1'),tag:t('tag2'),title:t('t2'),text:t('x2'),img:'vr',go:t('g2')}
   ];
@@ -328,21 +328,22 @@ function setLang(l){
 }
 
 /* ---------- rutas (vistas) ---------- */
-var VIEWS=['inicio','noticias','fox-17','fox-ja-v2','proyectos','juguetes','toy','videos','stunning','galeria','network','sugerencias','contacto'],cur='inicio';
+var VIEWS=['inicio','noticias','fox-17','fox-v2','proyectos','juguetes','toy','videos','stunning','galeria','network','sugerencias','contacto'],cur='inicio';
 function route(keep){
   var r=(location.hash||'#inicio').slice(1),anchor=null;
+  if(r==='fox-ja-v2')r='fox-v2';
   if(r==='descargas'){r='fox-17';anchor='descargas'}
   var toyId=null;if(r.indexOf('toy-')===0){toyId=r.slice(4);r='toy'}
   if(VIEWS.indexOf(r)<0)r='inicio';
   cur=r;
   $$('.view').forEach(function(v){v.classList.toggle('on',v.dataset.view===r)});
   if(toyId)renderToy(toyId);
-  var hl=r==='fox-ja-v2'?'noticias':r==='fox-17'?(anchor?'descargas':'noticias'):r==='toy'?'juguetes':r;
+  var hl=r==='fox-v2'?'noticias':r==='fox-17'?(anchor?'descargas':'noticias'):r==='toy'?'juguetes':r;
   $$('[data-r]').forEach(function(a){a.classList.toggle('on',a.dataset.r===hl)});
   watch($('.view.on'));
   if(anchor){setTimeout(function(){var el=document.getElementById(anchor);if(el)el.scrollIntoView({block:'start'})},60)}
   else if(!keep)window.scrollTo(0,0);
-  var tab=t({inicio:'ti',noticias:'tn','fox-17':'tf','fox-ja-v2':'tf',proyectos:'tp',juguetes:'tj',toy:'tt',videos:'tv',stunning:'ts',galeria:'tg',network:'tnw',sugerencias:'tsu',contacto:'tc'}[r]);
+  var tab=t({inicio:'ti',noticias:'tn','fox-17':'tf','fox-v2':'tf',proyectos:'tp',juguetes:'tj',toy:'tt',videos:'tv',stunning:'ts',galeria:'tg',network:'tnw',sugerencias:'tsu',contacto:'tc'}[r]);
   document.title=tab+' · Loco Lyoko 4';
 }
 window.addEventListener('hashchange',function(){route()});
